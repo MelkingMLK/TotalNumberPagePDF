@@ -12,4 +12,4 @@ for nome_file in os.listdir(cartella):
         num_pagine = len(reader.pages)
         totale_pagine += num_pagine
 
-print(f"\nTotale pagine: {totale_pagine}")
+print(f"\nTotal pages: {totale_pagine}")
